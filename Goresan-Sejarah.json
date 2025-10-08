@@ -1102,6 +1102,106 @@
         "name": "gatau",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "Backsound 1 (1).wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "Backsound 1 (1).wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "Mulai.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "Mulai.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "Setting.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "Setting.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "Kembali.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "Kembali.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "Lanjutkan.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "Lanjutkan.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "Backsound 2 (1).wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "Backsound 2 (1).wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "Buku Pilih Mode (2).wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "Buku Pilih Mode (2).wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "Lencana Pilih Mode.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "Lencana Pilih Mode.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "Game Controller Pilih Mode (1).wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "Game Controller Pilih Mode (1).wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "Game Controller Pilih Mode (1)2.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "Game Controller Pilih Mode (1)2.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
       }
     ],
     "resourceFolders": []
@@ -1451,7 +1551,7 @@
           "height": 0,
           "keepRatio": true,
           "layer": "",
-          "name": "settings",
+          "name": "setting",
           "persistentUuid": "0f1e3b90-9605-437d-bba0-b429f06b7b47",
           "width": 0,
           "x": 420,
@@ -1802,7 +1902,7 @@
         {
           "adaptCollisionMaskAutomatically": true,
           "assetStoreId": "",
-          "name": "settings",
+          "name": "setting",
           "type": "Sprite",
           "updateIfNotVisible": false,
           "variables": [],
@@ -1922,7 +2022,7 @@
             "objectName": "mulai"
           },
           {
-            "objectName": "settings"
+            "objectName": "setting"
           }
         ]
       },
@@ -1945,6 +2045,26 @@
                 "value": "ReadStringFromStorage"
               },
               "parameters": [
+                "\"settings\"",
+                "\"audio\"",
+                "",
+                "temp"
+              ]
+            },
+            {
+              "type": {
+                "value": "JSONToVariableStructure2"
+              },
+              "parameters": [
+                "temp",
+                "settings"
+              ]
+            },
+            {
+              "type": {
+                "value": "ReadStringFromStorage"
+              },
+              "parameters": [
                 "\"save\"",
                 "\"game\"",
                 "",
@@ -1958,6 +2078,19 @@
               "parameters": [
                 "temp",
                 "save"
+              ]
+            },
+            {
+              "type": {
+                "value": "PlayMusicCanal"
+              },
+              "parameters": [
+                "",
+                "Backsound 1 (1).wav",
+                "2",
+                "yes",
+                "settings.BGM",
+                ""
               ]
             }
           ]
@@ -1977,6 +2110,19 @@
             }
           ],
           "actions": [
+            {
+              "type": {
+                "value": "PlaySoundCanal"
+              },
+              "parameters": [
+                "",
+                "Mulai.wav",
+                "1",
+                "",
+                "settings.SFX",
+                "1"
+              ]
+            },
             {
               "type": {
                 "value": "SetStringVariable"
@@ -2007,13 +2153,26 @@
                 "value": "ButtonStates::ButtonFSM::IsClicked"
               },
               "parameters": [
-                "settings",
+                "setting",
                 "ButtonFSM",
                 ""
               ]
             }
           ],
           "actions": [
+            {
+              "type": {
+                "value": "PlaySoundCanal"
+              },
+              "parameters": [
+                "",
+                "Setting.wav",
+                "1",
+                "",
+                "settings.SFX",
+                "1"
+              ]
+            },
             {
               "type": {
                 "value": "Scene"
@@ -2521,6 +2680,19 @@
           "actions": [
             {
               "type": {
+                "value": "PlayMusicCanal"
+              },
+              "parameters": [
+                "",
+                "Backsound 2 (1).wav",
+                "2",
+                "",
+                "settings.BGM",
+                "1"
+              ]
+            },
+            {
+              "type": {
                 "value": "PrioritizeLoadingOfScene"
               },
               "parameters": [
@@ -2665,7 +2837,7 @@
       "name": "Settings",
       "r": 209,
       "standardSortMethod": true,
-      "stopSoundsOnStartup": true,
+      "stopSoundsOnStartup": false,
       "title": "",
       "v": 209,
       "uiSettings": {
@@ -3811,6 +3983,19 @@
               "actions": [
                 {
                   "type": {
+                    "value": "PlaySoundCanal"
+                  },
+                  "parameters": [
+                    "",
+                    "Kembali.wav",
+                    "1",
+                    "",
+                    "settings.SFX",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
                     "value": "PanelSpriteSlider::PanelSpriteSlider::SetValue"
                   },
                   "parameters": [
@@ -3870,6 +4055,19 @@
                 }
               ],
               "actions": [
+                {
+                  "type": {
+                    "value": "PlaySoundCanal"
+                  },
+                  "parameters": [
+                    "",
+                    "Lanjutkan.wav",
+                    "1",
+                    "",
+                    "settings.SFX",
+                    "1"
+                  ]
+                },
                 {
                   "type": {
                     "value": "EcrireFichierTxt"
@@ -4008,7 +4206,7 @@
       "name": "Menu",
       "r": 209,
       "standardSortMethod": true,
-      "stopSoundsOnStartup": true,
+      "stopSoundsOnStartup": false,
       "title": "",
       "v": 209,
       "uiSettings": {
@@ -4021,7 +4219,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 0.4481978045410359,
+        "zoomFactor": 0.4950840073748891,
         "windowMask": false
       },
       "objectsGroups": [],
@@ -4951,6 +5149,19 @@
           "actions": [
             {
               "type": {
+                "value": "PlaySoundCanal"
+              },
+              "parameters": [
+                "",
+                "Game Controller Pilih Mode (1)2.wav",
+                "1",
+                "",
+                "settings.SFX",
+                "1"
+              ]
+            },
+            {
+              "type": {
                 "value": "SetStringVariable"
               },
               "parameters": [
@@ -4988,6 +5199,19 @@
           "actions": [
             {
               "type": {
+                "value": "PlaySoundCanal"
+              },
+              "parameters": [
+                "",
+                "Lencana Pilih Mode.wav",
+                "1",
+                "",
+                "settings.SFX",
+                "1"
+              ]
+            },
+            {
+              "type": {
                 "value": "SetStringVariable"
               },
               "parameters": [
@@ -5023,6 +5247,19 @@
             }
           ],
           "actions": [
+            {
+              "type": {
+                "value": "PlaySoundCanal"
+              },
+              "parameters": [
+                "",
+                "Buku Pilih Mode (2).wav",
+                "1",
+                "",
+                "settings.SFX",
+                "1"
+              ]
+            },
             {
               "type": {
                 "value": "SetStringVariable"
@@ -5158,7 +5395,7 @@
       "name": "Galeri Sejarah",
       "r": 209,
       "standardSortMethod": true,
-      "stopSoundsOnStartup": true,
+      "stopSoundsOnStartup": false,
       "title": "",
       "v": 209,
       "uiSettings": {
@@ -30376,6 +30613,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "Tombol",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
