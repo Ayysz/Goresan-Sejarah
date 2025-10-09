@@ -1202,6 +1202,186 @@
         "preloadAsSound": false,
         "preloadInCache": false,
         "userAdded": false
+      },
+      {
+        "file": "Klik Pahlawan.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "Klik Pahlawan.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "Soekarno (1).wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "Soekarno (1).wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "Soekarno (1)2.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "Soekarno (1)2.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "Soekarno (1)3.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "Soekarno (1)3.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "Ki Hadjar Dewantara.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "Ki Hadjar Dewantara.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "R.A Kartini.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "R.A Kartini.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "Fatmawati.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "Fatmawati.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "Permainan Tebak Nama.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "Permainan Tebak Nama.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "Permainan Jigsaw Puzzle.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "Permainan Jigsaw Puzzle.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "Klik Pahlawan (1).wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "Klik Pahlawan (1).wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "Cek Jawaban.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "Cek Jawaban.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "C:/Users/Aulia/Downloads/Cek Jawaban.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "C:\\Users\\Aulia\\Downloads\\Cek Jawaban.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "Lanjutkan2.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "Lanjutkan2.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "Put the Puzzle 1.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "Put the Puzzle 1.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "Back to home (1).wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "Back to home (1).wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "Kamu Menang.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "Kamu Menang.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "Lencana Up.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "Lencana Up.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "Soekarno (2).wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "Soekarno (2).wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
       }
     ],
     "resourceFolders": []
@@ -1281,19 +1461,18 @@
       "value": "0"
     },
     {
-      "folded": true,
       "name": "settings",
       "type": "structure",
       "children": [
         {
           "name": "BGM",
           "type": "number",
-          "value": 0
+          "value": 50
         },
         {
           "name": "SFX",
           "type": "number",
-          "value": 0
+          "value": 50
         }
       ]
     },
@@ -2298,7 +2477,7 @@
       "name": "Loading",
       "r": 209,
       "standardSortMethod": true,
-      "stopSoundsOnStartup": true,
+      "stopSoundsOnStartup": false,
       "title": "",
       "v": 209,
       "uiSettings": {
@@ -2678,19 +2857,6 @@
             }
           ],
           "actions": [
-            {
-              "type": {
-                "value": "PlayMusicCanal"
-              },
-              "parameters": [
-                "",
-                "Backsound 2 (1).wav",
-                "2",
-                "",
-                "settings.BGM",
-                "1"
-              ]
-            },
             {
               "type": {
                 "value": "PrioritizeLoadingOfScene"
@@ -5395,7 +5561,7 @@
       "name": "Galeri Sejarah",
       "r": 209,
       "standardSortMethod": true,
-      "stopSoundsOnStartup": false,
+      "stopSoundsOnStartup": true,
       "title": "",
       "v": 209,
       "uiSettings": {
@@ -6151,6 +6317,19 @@
           "actions": [
             {
               "type": {
+                "value": "PlayMusicCanal"
+              },
+              "parameters": [
+                "",
+                "Backsound 2 (1).wav",
+                "2",
+                "",
+                "settings.BGM",
+                "1"
+              ]
+            },
+            {
+              "type": {
                 "value": "ActivateBehavior"
               },
               "parameters": [
@@ -6468,6 +6647,19 @@
           "actions": [
             {
               "type": {
+                "value": "PlaySoundCanal"
+              },
+              "parameters": [
+                "",
+                "Kembali.wav",
+                "1",
+                "",
+                "settings.SFX",
+                "1"
+              ]
+            },
+            {
+              "type": {
                 "value": "SetStringVariable"
               },
               "parameters": [
@@ -6503,6 +6695,19 @@
             }
           ],
           "actions": [
+            {
+              "type": {
+                "value": "PlaySoundCanal"
+              },
+              "parameters": [
+                "",
+                "Klik Pahlawan.wav",
+                "1",
+                "",
+                "settings.SFX",
+                "1"
+              ]
+            },
             {
               "type": {
                 "value": "SetStringVariable"
@@ -6542,6 +6747,19 @@
           "actions": [
             {
               "type": {
+                "value": "PlaySoundCanal"
+              },
+              "parameters": [
+                "",
+                "Klik Pahlawan.wav",
+                "1",
+                "",
+                "settings.SFX",
+                "1"
+              ]
+            },
+            {
+              "type": {
                 "value": "SetStringVariable"
               },
               "parameters": [
@@ -6579,6 +6797,19 @@
           "actions": [
             {
               "type": {
+                "value": "PlaySoundCanal"
+              },
+              "parameters": [
+                "",
+                "Klik Pahlawan.wav",
+                "1",
+                "",
+                "settings.SFX",
+                "1"
+              ]
+            },
+            {
+              "type": {
                 "value": "SetStringVariable"
               },
               "parameters": [
@@ -6614,6 +6845,19 @@
             }
           ],
           "actions": [
+            {
+              "type": {
+                "value": "PlaySoundCanal"
+              },
+              "parameters": [
+                "",
+                "Klik Pahlawan.wav",
+                "1",
+                "",
+                "settings.SFX",
+                "1"
+              ]
+            },
             {
               "type": {
                 "value": "SetStringVariable"
@@ -6749,7 +6993,7 @@
       "name": "Soekarno",
       "r": 209,
       "standardSortMethod": true,
-      "stopSoundsOnStartup": true,
+      "stopSoundsOnStartup": false,
       "title": "",
       "v": 209,
       "uiSettings": {
@@ -7220,7 +7464,7 @@
               "name": "AutoTyping",
               "type": "AutoTyping::AutoTyping",
               "Text": "Text",
-              "Interval": 0.03,
+              "Interval": 0.065,
               "CharacterJustAdded": false,
               "FullText": "",
               "TypedText": ""
@@ -7509,6 +7753,19 @@
             },
             {
               "type": {
+                "value": "PlaySoundCanal"
+              },
+              "parameters": [
+                "",
+                "Soekarno (2).wav",
+                "1",
+                "",
+                "settings.SFX",
+                "1"
+              ]
+            },
+            {
+              "type": {
                 "value": "Tween::TweenBehavior::AddObjectOpacityTween2"
               },
               "parameters": [
@@ -7536,7 +7793,7 @@
                 "value": "Wait"
               },
               "parameters": [
-                "7"
+                "16.2"
               ]
             },
             {
@@ -7645,6 +7902,19 @@
             }
           ],
           "actions": [
+            {
+              "type": {
+                "value": "PlaySoundCanal"
+              },
+              "parameters": [
+                "",
+                "Kembali.wav",
+                "1",
+                "",
+                "settings.SFX",
+                "1"
+              ]
+            },
             {
               "type": {
                 "value": "SetStringVariable"
@@ -7792,7 +8062,7 @@
       "name": "Ki Hajar",
       "r": 209,
       "standardSortMethod": true,
-      "stopSoundsOnStartup": true,
+      "stopSoundsOnStartup": false,
       "title": "",
       "v": 209,
       "uiSettings": {
@@ -8353,7 +8623,7 @@
               "name": "AutoTyping",
               "type": "AutoTyping::AutoTyping",
               "Text": "Text",
-              "Interval": 0.03,
+              "Interval": 0.06,
               "CharacterJustAdded": false,
               "FullText": "",
               "TypedText": ""
@@ -8363,7 +8633,7 @@
               "type": "Tween::TweenBehavior"
             }
           ],
-          "string": "Ki Hajar Dewantara lahir di Yogyakarta, 2 Mei 1889 dengan nama lahir Raden Mas Soewardi Soeryaningrat, dan wafat pada 28 April 1959. Beliau adalah pelopor pendidikan nasional dan tokoh pendiri Taman Siswa sehingga dijuluki sebagai Bapak Pendidikan Nasional.",
+          "string": "Ki Hajar Dewantara lahir di Yogyakarta, 2 Mei 1889 dengan nama asli Raden Mas Soewardi Soeryaningrat, dan wafat pada 28 April 1959. Beliau adalah pelopor pendidikan nasional dan tokoh pendiri Taman Siswa sehingga dijuluki sebagai Bapak Pendidikan Nasional.",
           "font": "Inter-SemiBold.otf",
           "textAlignment": "left",
           "characterSize": 32,
@@ -8386,7 +8656,7 @@
             "shadowOpacity": 127,
             "smoothed": true,
             "underlined": false,
-            "text": "Ki Hajar Dewantara lahir di Yogyakarta, 2 Mei 1889 dengan nama lahir Raden Mas Soewardi Soeryaningrat, dan wafat pada 28 April 1959. Beliau adalah pelopor pendidikan nasional dan tokoh pendiri Taman Siswa sehingga dijuluki sebagai Bapak Pendidikan Nasional.",
+            "text": "Ki Hajar Dewantara lahir di Yogyakarta, 2 Mei 1889 dengan nama asli Raden Mas Soewardi Soeryaningrat, dan wafat pada 28 April 1959. Beliau adalah pelopor pendidikan nasional dan tokoh pendiri Taman Siswa sehingga dijuluki sebagai Bapak Pendidikan Nasional.",
             "font": "Inter-SemiBold.otf",
             "textAlignment": "left",
             "verticalTextAlignment": "top",
@@ -8552,6 +8822,19 @@
             },
             {
               "type": {
+                "value": "PlaySoundCanal"
+              },
+              "parameters": [
+                "",
+                "Ki Hadjar Dewantara.wav",
+                "1",
+                "",
+                "settings.SFX",
+                "1"
+              ]
+            },
+            {
+              "type": {
                 "value": "Tween::TweenBehavior::AddObjectOpacityTween2"
               },
               "parameters": [
@@ -8579,7 +8862,7 @@
                 "value": "Wait"
               },
               "parameters": [
-                "8.55"
+                "16.5"
               ]
             },
             {
@@ -8688,6 +8971,19 @@
             }
           ],
           "actions": [
+            {
+              "type": {
+                "value": "PlaySoundCanal"
+              },
+              "parameters": [
+                "",
+                "Kembali.wav",
+                "1",
+                "",
+                "settings.SFX",
+                "1"
+              ]
+            },
             {
               "type": {
                 "value": "SetStringVariable"
@@ -9396,7 +9692,7 @@
               "name": "AutoTyping",
               "type": "AutoTyping::AutoTyping",
               "Text": "Text",
-              "Interval": 0.03,
+              "Interval": 0.06,
               "CharacterJustAdded": false,
               "FullText": "",
               "TypedText": ""
@@ -9595,6 +9891,19 @@
             },
             {
               "type": {
+                "value": "PlaySoundCanal"
+              },
+              "parameters": [
+                "",
+                "R.A Kartini.wav",
+                "1",
+                "",
+                "settings.SFX",
+                "1"
+              ]
+            },
+            {
+              "type": {
                 "value": "Tween::TweenBehavior::AddObjectOpacityTween2"
               },
               "parameters": [
@@ -9622,7 +9931,7 @@
                 "value": "Wait"
               },
               "parameters": [
-                "8.5"
+                "16"
               ]
             },
             {
@@ -9731,6 +10040,19 @@
             }
           ],
           "actions": [
+            {
+              "type": {
+                "value": "PlaySoundCanal"
+              },
+              "parameters": [
+                "",
+                "Kembali.wav",
+                "1",
+                "",
+                "settings.SFX",
+                "1"
+              ]
+            },
             {
               "type": {
                 "value": "SetStringVariable"
@@ -10349,7 +10671,7 @@
               "name": "AutoTyping",
               "type": "AutoTyping::AutoTyping",
               "Text": "Text",
-              "Interval": 0.03,
+              "Interval": 0.06,
               "CharacterJustAdded": false,
               "FullText": "",
               "TypedText": ""
@@ -10638,6 +10960,19 @@
             },
             {
               "type": {
+                "value": "PlaySoundCanal"
+              },
+              "parameters": [
+                "",
+                "Fatmawati.wav",
+                "1",
+                "",
+                "settings.SFX",
+                "1"
+              ]
+            },
+            {
+              "type": {
                 "value": "Tween::TweenBehavior::AddObjectOpacityTween2"
               },
               "parameters": [
@@ -10665,7 +11000,7 @@
                 "value": "Wait"
               },
               "parameters": [
-                "6.8"
+                "14.8"
               ]
             },
             {
@@ -10774,6 +11109,19 @@
             }
           ],
           "actions": [
+            {
+              "type": {
+                "value": "PlaySoundCanal"
+              },
+              "parameters": [
+                "",
+                "Kembali.wav",
+                "1",
+                "",
+                "settings.SFX",
+                "1"
+              ]
+            },
             {
               "type": {
                 "value": "SetStringVariable"
@@ -11475,6 +11823,19 @@
           "actions": [
             {
               "type": {
+                "value": "PlayMusicCanal"
+              },
+              "parameters": [
+                "",
+                "Backsound 2 (1).wav",
+                "2",
+                "",
+                "settings.BGM",
+                "1"
+              ]
+            },
+            {
+              "type": {
                 "value": "ActivateBehavior"
               },
               "parameters": [
@@ -11684,6 +12045,19 @@
           "actions": [
             {
               "type": {
+                "value": "PlaySoundCanal"
+              },
+              "parameters": [
+                "",
+                "Permainan Tebak Nama.wav",
+                "1",
+                "",
+                "settings.SFX",
+                "1"
+              ]
+            },
+            {
+              "type": {
                 "value": "SetStringVariable"
               },
               "parameters": [
@@ -11721,6 +12095,19 @@
           "actions": [
             {
               "type": {
+                "value": "PlaySoundCanal"
+              },
+              "parameters": [
+                "",
+                "Permainan Jigsaw Puzzle.wav",
+                "1",
+                "",
+                "settings.SFX",
+                "1"
+              ]
+            },
+            {
+              "type": {
                 "value": "SetStringVariable"
               },
               "parameters": [
@@ -11756,6 +12143,19 @@
             }
           ],
           "actions": [
+            {
+              "type": {
+                "value": "PlaySoundCanal"
+              },
+              "parameters": [
+                "",
+                "Kembali.wav",
+                "1",
+                "",
+                "settings.SFX",
+                "1"
+              ]
+            },
             {
               "type": {
                 "value": "SetStringVariable"
@@ -11891,7 +12291,7 @@
       "name": "Tebak Nama",
       "r": 209,
       "standardSortMethod": true,
-      "stopSoundsOnStartup": true,
+      "stopSoundsOnStartup": false,
       "title": "",
       "v": 209,
       "uiSettings": {
@@ -14828,7 +15228,28 @@
           "updateIfNotVisible": false,
           "variables": [],
           "effects": [],
-          "behaviors": [],
+          "behaviors": [
+            {
+              "name": "EllipseMovement",
+              "type": "EllipseMovement::EllipseMovement",
+              "RadiusX": 0,
+              "RadiusY": 10,
+              "LoopDuration": 5.5,
+              "InitialTurningLeft": false,
+              "InitialDirectionAngle": 0,
+              "ShouldRotate": false,
+              "RotationOffset": 0,
+              "CenterX": 0,
+              "CenterY": 0,
+              "MovementAngle": 0,
+              "OldX": 2.0247e-320,
+              "OldY": 2.0247e-320
+            },
+            {
+              "name": "Tween",
+              "type": "Tween::TweenBehavior"
+            }
+          ],
           "animations": [
             {
               "name": "",
@@ -14888,7 +15309,28 @@
           "updateIfNotVisible": false,
           "variables": [],
           "effects": [],
-          "behaviors": [],
+          "behaviors": [
+            {
+              "name": "EllipseMovement",
+              "type": "EllipseMovement::EllipseMovement",
+              "RadiusX": 0,
+              "RadiusY": 10,
+              "LoopDuration": 5.5,
+              "InitialTurningLeft": false,
+              "InitialDirectionAngle": 0,
+              "ShouldRotate": false,
+              "RotationOffset": 0,
+              "CenterX": 0,
+              "CenterY": 0,
+              "MovementAngle": 0,
+              "OldX": 2.0247e-320,
+              "OldY": 2.0247e-320
+            },
+            {
+              "name": "Tween",
+              "type": "Tween::TweenBehavior"
+            }
+          ],
           "animations": [
             {
               "name": "",
@@ -14948,7 +15390,28 @@
           "updateIfNotVisible": false,
           "variables": [],
           "effects": [],
-          "behaviors": [],
+          "behaviors": [
+            {
+              "name": "EllipseMovement",
+              "type": "EllipseMovement::EllipseMovement",
+              "RadiusX": 0,
+              "RadiusY": 10,
+              "LoopDuration": 5.5,
+              "InitialTurningLeft": false,
+              "InitialDirectionAngle": 0,
+              "ShouldRotate": false,
+              "RotationOffset": 0,
+              "CenterX": 0,
+              "CenterY": 0,
+              "MovementAngle": 0,
+              "OldX": 2.0247e-320,
+              "OldY": 2.0247e-320
+            },
+            {
+              "name": "Tween",
+              "type": "Tween::TweenBehavior"
+            }
+          ],
           "animations": [
             {
               "name": "",
@@ -15008,7 +15471,28 @@
           "updateIfNotVisible": false,
           "variables": [],
           "effects": [],
-          "behaviors": [],
+          "behaviors": [
+            {
+              "name": "EllipseMovement",
+              "type": "EllipseMovement::EllipseMovement",
+              "RadiusX": 0,
+              "RadiusY": 10,
+              "LoopDuration": 5.5,
+              "InitialTurningLeft": false,
+              "InitialDirectionAngle": 0,
+              "ShouldRotate": false,
+              "RotationOffset": 0,
+              "CenterX": 0,
+              "CenterY": 0,
+              "MovementAngle": 0,
+              "OldX": 2.0247e-320,
+              "OldY": 2.0247e-320
+            },
+            {
+              "name": "Tween",
+              "type": "Tween::TweenBehavior"
+            }
+          ],
           "animations": [
             {
               "name": "",
@@ -15818,6 +16302,19 @@
                   "actions": [
                     {
                       "type": {
+                        "value": "PlaySoundCanal"
+                      },
+                      "parameters": [
+                        "",
+                        "Kembali.wav",
+                        "1",
+                        "",
+                        "settings.SFX",
+                        "1"
+                      ]
+                    },
+                    {
+                      "type": {
                         "value": "PanelSpriteSlider::PanelSpriteSlider::SetValue"
                       },
                       "parameters": [
@@ -15879,6 +16376,19 @@
                   "actions": [
                     {
                       "type": {
+                        "value": "PlaySoundCanal"
+                      },
+                      "parameters": [
+                        "",
+                        "Lanjutkan2.wav",
+                        "1",
+                        "",
+                        "settings.SFX",
+                        "1"
+                      ]
+                    },
+                    {
+                      "type": {
                         "value": "EcrireFichierTxt"
                       },
                       "parameters": [
@@ -15928,6 +16438,19 @@
                 }
               ],
               "actions": [
+                {
+                  "type": {
+                    "value": "PlaySoundCanal"
+                  },
+                  "parameters": [
+                    "",
+                    "Klik Pahlawan (1).wav",
+                    "1",
+                    "",
+                    "settings.SFX",
+                    "1"
+                  ]
+                },
                 {
                   "type": {
                     "value": "ChangePlan"
@@ -16605,6 +17128,19 @@
               "actions": [
                 {
                   "type": {
+                    "value": "PlaySoundCanal"
+                  },
+                  "parameters": [
+                    "",
+                    "Klik Pahlawan (1).wav",
+                    "1",
+                    "",
+                    "settings.SFX",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
                     "value": "ChangePlan"
                   },
                   "parameters": [
@@ -17280,6 +17816,19 @@
               "actions": [
                 {
                   "type": {
+                    "value": "PlaySoundCanal"
+                  },
+                  "parameters": [
+                    "",
+                    "Klik Pahlawan (1).wav",
+                    "1",
+                    "",
+                    "settings.SFX",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
                     "value": "ChangePlan"
                   },
                   "parameters": [
@@ -17953,6 +18502,19 @@
                 }
               ],
               "actions": [
+                {
+                  "type": {
+                    "value": "PlaySoundCanal"
+                  },
+                  "parameters": [
+                    "",
+                    "Klik Pahlawan (1).wav",
+                    "1",
+                    "",
+                    "settings.SFX",
+                    "1"
+                  ]
+                },
                 {
                   "type": {
                     "value": "ChangePlan"
@@ -18688,7 +19250,21 @@
                   ]
                 }
               ],
-              "actions": [],
+              "actions": [
+                {
+                  "type": {
+                    "value": "PlaySoundCanal"
+                  },
+                  "parameters": [
+                    "",
+                    "Cek Jawaban.wav",
+                    "1",
+                    "",
+                    "settings.SFX",
+                    "1"
+                  ]
+                }
+              ],
               "events": [
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -19408,11 +19984,80 @@
                   "actions": [
                     {
                       "type": {
+                        "value": "PlaySoundCanal"
+                      },
+                      "parameters": [
+                        "",
+                        "Kamu Menang.wav",
+                        "1",
+                        "",
+                        "settings.SFX",
+                        "1"
+                      ]
+                    },
+                    {
+                      "type": {
                         "value": "ShowLayer"
                       },
                       "parameters": [
                         "",
                         "\"selesai\""
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "LayerVisible"
+                      },
+                      "parameters": [
+                        "",
+                        "\"selesai\""
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "ActivateBehavior"
+                      },
+                      "parameters": [
+                        "paused",
+                        "ButtonScaleTween",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "ActivateBehavior"
+                      },
+                      "parameters": [
+                        "back",
+                        "ButtonScaleTween",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "ActivateBehavior"
+                      },
+                      "parameters": [
+                        "paused",
+                        "ButtonFSM",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "ActivateBehavior"
+                      },
+                      "parameters": [
+                        "back",
+                        "ButtonFSM",
+                        ""
                       ]
                     }
                   ]
@@ -19427,7 +20072,6 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "Tombol",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -19447,6 +20091,19 @@
                 }
               ],
               "actions": [
+                {
+                  "type": {
+                    "value": "PlaySoundCanal"
+                  },
+                  "parameters": [
+                    "",
+                    "Kembali.wav",
+                    "1",
+                    "",
+                    "settings.SFX",
+                    "1"
+                  ]
+                },
                 {
                   "type": {
                     "value": "SetStringVariable"
@@ -19484,6 +20141,19 @@
                 }
               ],
               "actions": [
+                {
+                  "type": {
+                    "value": "PlaySoundCanal"
+                  },
+                  "parameters": [
+                    "",
+                    "Lanjutkan2.wav",
+                    "1",
+                    "",
+                    "settings.SFX",
+                    "1"
+                  ]
+                },
                 {
                   "type": {
                     "value": "SetStringVariable"
@@ -19754,7 +20424,7 @@
       "name": "Pilih Pahlawan",
       "r": 209,
       "standardSortMethod": true,
-      "stopSoundsOnStartup": true,
+      "stopSoundsOnStartup": false,
       "title": "",
       "v": 209,
       "uiSettings": {
@@ -20823,6 +21493,19 @@
           "actions": [
             {
               "type": {
+                "value": "PlaySoundCanal"
+              },
+              "parameters": [
+                "",
+                "Klik Pahlawan (1).wav",
+                "1",
+                "",
+                "settings.SFX",
+                "1"
+              ]
+            },
+            {
+              "type": {
                 "value": "SetBooleanVariable"
               },
               "parameters": [
@@ -20868,6 +21551,19 @@
             }
           ],
           "actions": [
+            {
+              "type": {
+                "value": "PlaySoundCanal"
+              },
+              "parameters": [
+                "",
+                "Klik Pahlawan (1).wav",
+                "1",
+                "",
+                "settings.SFX",
+                "1"
+              ]
+            },
             {
               "type": {
                 "value": "SetBooleanVariable"
@@ -20917,6 +21613,19 @@
           "actions": [
             {
               "type": {
+                "value": "PlaySoundCanal"
+              },
+              "parameters": [
+                "",
+                "Klik Pahlawan (1).wav",
+                "1",
+                "",
+                "settings.SFX",
+                "1"
+              ]
+            },
+            {
+              "type": {
                 "value": "SetBooleanVariable"
               },
               "parameters": [
@@ -20964,6 +21673,19 @@
           "actions": [
             {
               "type": {
+                "value": "PlaySoundCanal"
+              },
+              "parameters": [
+                "",
+                "Klik Pahlawan (1).wav",
+                "1",
+                "",
+                "settings.SFX",
+                "1"
+              ]
+            },
+            {
+              "type": {
                 "value": "SetBooleanVariable"
               },
               "parameters": [
@@ -21009,6 +21731,19 @@
             }
           ],
           "actions": [
+            {
+              "type": {
+                "value": "PlaySoundCanal"
+              },
+              "parameters": [
+                "",
+                "Kembali.wav",
+                "1",
+                "",
+                "settings.SFX",
+                "1"
+              ]
+            },
             {
               "type": {
                 "value": "SetStringVariable"
@@ -21148,7 +21883,7 @@
       "name": "Puzzle",
       "r": 209,
       "standardSortMethod": true,
-      "stopSoundsOnStartup": true,
+      "stopSoundsOnStartup": false,
       "title": "",
       "v": 209,
       "uiSettings": {
@@ -26645,13 +27380,11 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "Soekarno",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
-              "folded": true,
               "type": "BuiltinCommonInstructions::Standard",
               "conditions": [
                 {
@@ -26699,6 +27432,19 @@
                   "actions": [
                     {
                       "type": {
+                        "value": "PlaySoundCanal"
+                      },
+                      "parameters": [
+                        "",
+                        "Put the Puzzle 1.wav",
+                        "1",
+                        "",
+                        "settings.SFX",
+                        "1"
+                      ]
+                    },
+                    {
+                      "type": {
                         "value": "ChangePlan"
                       },
                       "parameters": [
@@ -26724,6 +27470,16 @@
                     }
                   ],
                   "actions": [
+                    {
+                      "type": {
+                        "value": "ChangePlan"
+                      },
+                      "parameters": [
+                        "puzzle_soekarno_kanan_atas",
+                        "=",
+                        "19"
+                      ]
+                    },
                     {
                       "type": {
                         "value": "ActivateBehavior"
@@ -26764,6 +27520,16 @@
                   "actions": [
                     {
                       "type": {
+                        "value": "ChangePlan"
+                      },
+                      "parameters": [
+                        "puzzle_soekarno_kiri_bawah",
+                        "=",
+                        "19"
+                      ]
+                    },
+                    {
+                      "type": {
                         "value": "ActivateBehavior"
                       },
                       "parameters": [
@@ -26789,6 +27555,16 @@
                     }
                   ],
                   "actions": [
+                    {
+                      "type": {
+                        "value": "ChangePlan"
+                      },
+                      "parameters": [
+                        "puzzle_soekarno_kanan_bawah",
+                        "=",
+                        "19"
+                      ]
+                    },
                     {
                       "type": {
                         "value": "ActivateBehavior"
@@ -26818,6 +27594,16 @@
                   "actions": [
                     {
                       "type": {
+                        "value": "ChangePlan"
+                      },
+                      "parameters": [
+                        "puzzle_soekarno_kiri_tengah",
+                        "=",
+                        "19"
+                      ]
+                    },
+                    {
+                      "type": {
                         "value": "ActivateBehavior"
                       },
                       "parameters": [
@@ -26843,6 +27629,16 @@
                     }
                   ],
                   "actions": [
+                    {
+                      "type": {
+                        "value": "ChangePlan"
+                      },
+                      "parameters": [
+                        "puzzle_soekarno_kiri_atas",
+                        "=",
+                        "19"
+                      ]
+                    },
                     {
                       "type": {
                         "value": "ActivateBehavior"
@@ -26872,6 +27668,16 @@
                   "actions": [
                     {
                       "type": {
+                        "value": "ChangePlan"
+                      },
+                      "parameters": [
+                        "puzzle_soekarno_kanan_tengah",
+                        "=",
+                        "19"
+                      ]
+                    },
+                    {
+                      "type": {
                         "value": "ActivateBehavior"
                       },
                       "parameters": [
@@ -26896,18 +27702,7 @@
                       ]
                     }
                   ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "ChangePlan"
-                      },
-                      "parameters": [
-                        "soekarno",
-                        "=",
-                        "19"
-                      ]
-                    }
-                  ],
+                  "actions": [],
                   "events": [
                     {
                       "type": "BuiltinCommonInstructions::Standard",
@@ -27530,6 +28325,12 @@
                     "=",
                     "kanan_tengah.X()"
                   ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::Once"
+                  },
+                  "parameters": []
                 }
               ],
               "actions": [
@@ -27539,6 +28340,19 @@
                   },
                   "parameters": [
                     "0.1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PlaySoundCanal"
+                  },
+                  "parameters": [
+                    "",
+                    "Kamu Menang.wav",
+                    "1",
+                    "",
+                    "settings.SFX",
+                    "1"
                   ]
                 },
                 {
@@ -27568,16 +28382,6 @@
                     "gatau",
                     "ButtonFSM",
                     "yes"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "DebuggerTools::ConsoleLog"
-                  },
-                  "parameters": [
-                    "\"menang\"",
-                    "\"info\"",
-                    ""
                   ]
                 }
               ],
@@ -27645,13 +28449,11 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "Fatmawati",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
-              "folded": true,
               "type": "BuiltinCommonInstructions::Standard",
               "conditions": [
                 {
@@ -27693,6 +28495,19 @@
                   "actions": [
                     {
                       "type": {
+                        "value": "PlaySoundCanal"
+                      },
+                      "parameters": [
+                        "",
+                        "Klik Pahlawan (1).wav",
+                        "1",
+                        "",
+                        "settings.SFX",
+                        "1"
+                      ]
+                    },
+                    {
+                      "type": {
                         "value": "ChangePlan"
                       },
                       "parameters": [
@@ -27718,6 +28533,16 @@
                     }
                   ],
                   "actions": [
+                    {
+                      "type": {
+                        "value": "ChangePlan"
+                      },
+                      "parameters": [
+                        "puzzle_fatmawati_kanan_atas",
+                        "=",
+                        "19"
+                      ]
+                    },
                     {
                       "type": {
                         "value": "ActivateBehavior"
@@ -27747,6 +28572,16 @@
                   "actions": [
                     {
                       "type": {
+                        "value": "ChangePlan"
+                      },
+                      "parameters": [
+                        "puzzle_fatmawati_kanan_tengah",
+                        "=",
+                        "19"
+                      ]
+                    },
+                    {
+                      "type": {
                         "value": "ActivateBehavior"
                       },
                       "parameters": [
@@ -27772,6 +28607,16 @@
                     }
                   ],
                   "actions": [
+                    {
+                      "type": {
+                        "value": "ChangePlan"
+                      },
+                      "parameters": [
+                        "puzzle_fatmawati_kanan_bawah",
+                        "=",
+                        "19"
+                      ]
+                    },
                     {
                       "type": {
                         "value": "ActivateBehavior"
@@ -27801,6 +28646,16 @@
                   "actions": [
                     {
                       "type": {
+                        "value": "ChangePlan"
+                      },
+                      "parameters": [
+                        "puzzle_fatmawati_kiri_atas",
+                        "=",
+                        "19"
+                      ]
+                    },
+                    {
+                      "type": {
                         "value": "ActivateBehavior"
                       },
                       "parameters": [
@@ -27826,6 +28681,16 @@
                     }
                   ],
                   "actions": [
+                    {
+                      "type": {
+                        "value": "ChangePlan"
+                      },
+                      "parameters": [
+                        "puzzle_fatmawati_kiri_tengah",
+                        "=",
+                        "19"
+                      ]
+                    },
                     {
                       "type": {
                         "value": "ActivateBehavior"
@@ -27855,6 +28720,16 @@
                   "actions": [
                     {
                       "type": {
+                        "value": "ChangePlan"
+                      },
+                      "parameters": [
+                        "puzzle_fatmawati_kiri_bawah",
+                        "=",
+                        "19"
+                      ]
+                    },
+                    {
+                      "type": {
                         "value": "ActivateBehavior"
                       },
                       "parameters": [
@@ -27879,18 +28754,7 @@
                       ]
                     }
                   ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "ChangePlan"
-                      },
-                      "parameters": [
-                        "fatmawati",
-                        "=",
-                        "19"
-                      ]
-                    }
-                  ],
+                  "actions": [],
                   "events": [
                     {
                       "type": "BuiltinCommonInstructions::Standard",
@@ -28502,6 +29366,12 @@
                     "=",
                     "kanan_atas.X()"
                   ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::Once"
+                  },
+                  "parameters": []
                 }
               ],
               "actions": [
@@ -28511,6 +29381,19 @@
                   },
                   "parameters": [
                     "0.1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PlaySoundCanal"
+                  },
+                  "parameters": [
+                    "",
+                    "Kamu Menang.wav",
+                    "1",
+                    "",
+                    "settings.SFX",
+                    "1"
                   ]
                 },
                 {
@@ -28607,13 +29490,11 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "Dewantara",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
-              "folded": true,
               "type": "BuiltinCommonInstructions::Standard",
               "conditions": [
                 {
@@ -28655,6 +29536,19 @@
                   "actions": [
                     {
                       "type": {
+                        "value": "PlaySoundCanal"
+                      },
+                      "parameters": [
+                        "",
+                        "Klik Pahlawan (1).wav",
+                        "1",
+                        "",
+                        "settings.SFX",
+                        "1"
+                      ]
+                    },
+                    {
+                      "type": {
                         "value": "ChangePlan"
                       },
                       "parameters": [
@@ -28680,6 +29574,16 @@
                     }
                   ],
                   "actions": [
+                    {
+                      "type": {
+                        "value": "ChangePlan"
+                      },
+                      "parameters": [
+                        "puzzle_dewantara_kanan_atas",
+                        "=",
+                        "19"
+                      ]
+                    },
                     {
                       "type": {
                         "value": "ActivateBehavior"
@@ -28720,6 +29624,16 @@
                   "actions": [
                     {
                       "type": {
+                        "value": "ChangePlan"
+                      },
+                      "parameters": [
+                        "puzzle_dewantara_kanan_tengah",
+                        "=",
+                        "19"
+                      ]
+                    },
+                    {
+                      "type": {
                         "value": "ActivateBehavior"
                       },
                       "parameters": [
@@ -28745,6 +29659,16 @@
                     }
                   ],
                   "actions": [
+                    {
+                      "type": {
+                        "value": "ChangePlan"
+                      },
+                      "parameters": [
+                        "puzzle_dewantara_kanan_bawah",
+                        "=",
+                        "19"
+                      ]
+                    },
                     {
                       "type": {
                         "value": "ActivateBehavior"
@@ -28774,6 +29698,16 @@
                   "actions": [
                     {
                       "type": {
+                        "value": "ChangePlan"
+                      },
+                      "parameters": [
+                        "puzzle_dewantara_kiri_atas",
+                        "=",
+                        "19"
+                      ]
+                    },
+                    {
+                      "type": {
                         "value": "ActivateBehavior"
                       },
                       "parameters": [
@@ -28801,6 +29735,16 @@
                   "actions": [
                     {
                       "type": {
+                        "value": "ChangePlan"
+                      },
+                      "parameters": [
+                        "puzzle_dewantara_kiri_tengah",
+                        "=",
+                        "19"
+                      ]
+                    },
+                    {
+                      "type": {
                         "value": "ActivateBehavior"
                       },
                       "parameters": [
@@ -28826,6 +29770,16 @@
                     }
                   ],
                   "actions": [
+                    {
+                      "type": {
+                        "value": "ChangePlan"
+                      },
+                      "parameters": [
+                        "puzzle_dewantara_kiri_bawah",
+                        "=",
+                        "19"
+                      ]
+                    },
                     {
                       "type": {
                         "value": "ActivateBehavior"
@@ -29475,6 +30429,12 @@
                     "=",
                     "kiri_bawah.X()"
                   ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::Once"
+                  },
+                  "parameters": []
                 }
               ],
               "actions": [
@@ -29483,7 +30443,20 @@
                     "value": "Wait"
                   },
                   "parameters": [
-                    "0.5"
+                    "0.1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PlaySoundCanal"
+                  },
+                  "parameters": [
+                    "",
+                    "Kamu Menang.wav",
+                    "1",
+                    "",
+                    "settings.SFX",
+                    "1"
                   ]
                 },
                 {
@@ -29580,13 +30553,11 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "Kartini",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
-              "folded": true,
               "type": "BuiltinCommonInstructions::Standard",
               "conditions": [
                 {
@@ -29628,6 +30599,19 @@
                   "actions": [
                     {
                       "type": {
+                        "value": "PlaySoundCanal"
+                      },
+                      "parameters": [
+                        "",
+                        "Klik Pahlawan (1).wav",
+                        "1",
+                        "",
+                        "settings.SFX",
+                        "1"
+                      ]
+                    },
+                    {
+                      "type": {
                         "value": "ChangePlan"
                       },
                       "parameters": [
@@ -29653,6 +30637,16 @@
                     }
                   ],
                   "actions": [
+                    {
+                      "type": {
+                        "value": "ChangePlan"
+                      },
+                      "parameters": [
+                        "puzzle_kartini_kanan_atas",
+                        "=",
+                        "19"
+                      ]
+                    },
                     {
                       "type": {
                         "value": "ActivateBehavior"
@@ -29693,6 +30687,16 @@
                   "actions": [
                     {
                       "type": {
+                        "value": "ChangePlan"
+                      },
+                      "parameters": [
+                        "puzzle_kartini_kanan_tengah",
+                        "=",
+                        "19"
+                      ]
+                    },
+                    {
+                      "type": {
                         "value": "ActivateBehavior"
                       },
                       "parameters": [
@@ -29718,6 +30722,16 @@
                     }
                   ],
                   "actions": [
+                    {
+                      "type": {
+                        "value": "ChangePlan"
+                      },
+                      "parameters": [
+                        "puzzle_kartini_kanan_bawah",
+                        "=",
+                        "19"
+                      ]
+                    },
                     {
                       "type": {
                         "value": "ActivateBehavior"
@@ -29747,6 +30761,16 @@
                   "actions": [
                     {
                       "type": {
+                        "value": "ChangePlan"
+                      },
+                      "parameters": [
+                        "puzzle_kartini_kiri_atas",
+                        "=",
+                        "19"
+                      ]
+                    },
+                    {
+                      "type": {
                         "value": "ActivateBehavior"
                       },
                       "parameters": [
@@ -29774,6 +30798,16 @@
                   "actions": [
                     {
                       "type": {
+                        "value": "ChangePlan"
+                      },
+                      "parameters": [
+                        "puzzle_kartini_kiri_tengah",
+                        "=",
+                        "19"
+                      ]
+                    },
+                    {
+                      "type": {
                         "value": "ActivateBehavior"
                       },
                       "parameters": [
@@ -29799,6 +30833,16 @@
                     }
                   ],
                   "actions": [
+                    {
+                      "type": {
+                        "value": "ChangePlan"
+                      },
+                      "parameters": [
+                        "puzzle_kartini_kiri_bawah",
+                        "=",
+                        "19"
+                      ]
+                    },
                     {
                       "type": {
                         "value": "ActivateBehavior"
@@ -30508,6 +31552,12 @@
                     "=",
                     "kanan_atas.X()"
                   ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::Once"
+                  },
+                  "parameters": []
                 }
               ],
               "actions": [
@@ -30517,6 +31567,19 @@
                   },
                   "parameters": [
                     "0.1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PlaySoundCanal"
+                  },
+                  "parameters": [
+                    "",
+                    "Kamu Menang.wav",
+                    "1",
+                    "",
+                    "settings.SFX",
+                    "1"
                   ]
                 },
                 {
@@ -30635,6 +31698,19 @@
               "actions": [
                 {
                   "type": {
+                    "value": "PlaySoundCanal"
+                  },
+                  "parameters": [
+                    "",
+                    "Kembali.wav",
+                    "1",
+                    "",
+                    "settings.SFX",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
                     "value": "HideLayer"
                   },
                   "parameters": [
@@ -30716,6 +31792,19 @@
                 }
               ],
               "actions": [
+                {
+                  "type": {
+                    "value": "PlaySoundCanal"
+                  },
+                  "parameters": [
+                    "",
+                    "Kembali.wav",
+                    "1",
+                    "",
+                    "settings.SFX",
+                    "1"
+                  ]
+                },
                 {
                   "type": {
                     "value": "HideLayer"
@@ -30839,6 +31928,19 @@
                 }
               ],
               "actions": [
+                {
+                  "type": {
+                    "value": "PlaySoundCanal"
+                  },
+                  "parameters": [
+                    "",
+                    "Back to home (1).wav",
+                    "1",
+                    "",
+                    "settings.SFX",
+                    "1"
+                  ]
+                },
                 {
                   "type": {
                     "value": "HideLayer"
@@ -30962,6 +32064,19 @@
                 }
               ],
               "actions": [
+                {
+                  "type": {
+                    "value": "PlaySoundCanal"
+                  },
+                  "parameters": [
+                    "",
+                    "Kembali.wav",
+                    "1",
+                    "",
+                    "settings.SFX",
+                    "1"
+                  ]
+                },
                 {
                   "type": {
                     "value": "HideLayer"
@@ -31098,7 +32213,17 @@
                     "value": "ActivateBehavior"
                   },
                   "parameters": [
-                    "back_paused",
+                    "pause",
+                    "ButtonFSM",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ActivateBehavior"
+                  },
+                  "parameters": [
+                    "back",
                     "ButtonFSM",
                     ""
                   ]
@@ -31184,7 +32309,17 @@
                     "value": "ActivateBehavior"
                   },
                   "parameters": [
-                    "back_paused",
+                    "back",
+                    "ButtonFSM",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ActivateBehavior"
+                  },
+                  "parameters": [
+                    "pause",
                     "ButtonFSM",
                     ""
                   ]
@@ -31199,6 +32334,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "Paused",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -31315,6 +32451,19 @@
                     }
                   ],
                   "actions": [
+                    {
+                      "type": {
+                        "value": "PlaySoundCanal"
+                      },
+                      "parameters": [
+                        "",
+                        "Kembali.wav",
+                        "1",
+                        "",
+                        "settings.SFX",
+                        "1"
+                      ]
+                    },
                     {
                       "type": {
                         "value": "PanelSpriteSlider::PanelSpriteSlider::SetValue"
@@ -31446,6 +32595,19 @@
                     }
                   ],
                   "actions": [
+                    {
+                      "type": {
+                        "value": "PlaySoundCanal"
+                      },
+                      "parameters": [
+                        "",
+                        "Lanjutkan2.wav",
+                        "1",
+                        "",
+                        "settings.SFX",
+                        "1"
+                      ]
+                    },
                     {
                       "type": {
                         "value": "EcrireFichierTxt"
@@ -31982,7 +33144,7 @@
       "name": "Lencana",
       "r": 209,
       "standardSortMethod": true,
-      "stopSoundsOnStartup": true,
+      "stopSoundsOnStartup": false,
       "title": "",
       "v": 209,
       "uiSettings": {
@@ -34000,6 +35162,19 @@
           "actions": [
             {
               "type": {
+                "value": "PlaySoundCanal"
+              },
+              "parameters": [
+                "",
+                "Lencana Up.wav",
+                "1",
+                "",
+                "settings.SFX",
+                "1"
+              ]
+            },
+            {
+              "type": {
                 "value": "ReadStringFromStorage"
               },
               "parameters": [
@@ -34283,6 +35458,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "Tebak Nama",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -34540,6 +35716,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "Galeri",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -34787,6 +35964,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "Game",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -34961,6 +36139,19 @@
             }
           ],
           "actions": [
+            {
+              "type": {
+                "value": "PlaySoundCanal"
+              },
+              "parameters": [
+                "",
+                "Kembali.wav",
+                "1",
+                "",
+                "settings.SFX",
+                "1"
+              ]
+            },
             {
               "type": {
                 "value": "SetStringVariable"
